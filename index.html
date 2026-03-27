@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subbu's NatureGold Organic Store</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+      background-size: cover;
+      color:white;
+      padding:40px;
+      text-align:center;
+    }
+
+    header h1 { font-size:40px; }
+
+    nav { background:#f4f4f4; padding:10px; text-align:center; }
+    nav a { margin:15px; text-decoration:none; color:#333; font-weight:bold; }
+
+    .hero {
+      padding:60px;
+      text-align:center;
+      background: linear-gradient(to right, #a8e063, #56ab2f);
+      color:white;
+    }
+
+    .tagline {
+      font-size:24px;
+      color:yellow;
+      font-weight:bold;
+      margin-top:10px;
+    }
+
+    .products {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-around;
+      padding:20px;
+      background:#f9fff9;
+    }
+
+    .card {
+      border:1px solid #ddd;
+      padding:15px;
+      width:30%;
+      margin:10px;
+      border-radius:10px;
+      text-align:center;
+      background:white;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    .about, .contact {
+      padding:30px;
+      text-align:center;
+    }
+
+    footer { background:#000; color:#fff; text-align:center; padding:15px; }
+
+    button {
+      background:#2e7d32;
+      color:white;
+      padding:10px 20px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Subbu's NatureGold Organic Store</h1>
+  <p>100% Natural & Organic Products</p>
+  <div class="tagline">🌿 Launching Soon – Stay Tuned 🌿</div>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Pure Nature, Pure Health</h2>
+  <p>Organic, chemical-free products for a healthy lifestyle</p>
+  <button onclick="alert('Launching Soon! Contact us for early orders')">Order Soon</button>
+</section>
+
+<section id="products" class="products">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924" alt="Organic Honey">
+    <h3>Organic Honey</h3>
+    <p>Pure & Natural Sweetness</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1604908811913-3c5b6b6f4d36" alt="Turmeric">
+    <h3>Organic Turmeric</h3>
+    <p>Rich in Health Benefits</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6" alt="Millets">
+    <h3>Millets</h3>
+    <p>Healthy & Organic Grains</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1579613832125-5d34a13ffe2a" alt="Dry Fruits">
+    <h3>Organic Dry Fruits</h3>
+    <p>Fresh & Nutritious</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc" alt="Spices">
+    <h3>Organic Spices</h3>
+    <p>Pure & Chemical-Free</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1592928302636-c83cf1c0baf3" alt="Vegetables">
+    <h3>Organic Vegetables</h3>
+    <p>Farm Fresh & Healthy</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>We provide high-quality organic products sourced directly from farms, ensuring freshness, purity, and natural goodness for your family.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: 9550023216</p>
+  <p>Email: subhsh.t92@gmail.com</p>
+  <p>Location: Chennai / Hyderabad</p>
+</section>
+
+<footer>
+  <p>© 2026 Subbu's NatureGold Organic Store. All Rights Reserved.</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/919550023216?text=Hi%20I%20am%20interested%20in%20your%20organic%20products" target="_blank">
+  💬 Order on WhatsApp
+</a>
+
+</body>
+</html>
